@@ -1,0 +1,13 @@
+{
+  "name": "day-063-home-study-notice",
+  "version": "1.0.0",
+  "description": "가정 학습 안내장 생성기 - 100일 바이브코딩 Day 63",
+  "private": true,
+  "scripts": {
+    "test": "playwright test"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.56.1",
+    "http-server": "^14.1.1"
+  }
+}
